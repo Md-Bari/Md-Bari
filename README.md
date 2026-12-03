@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=220&section=header&text=Md%20Rofiqul%20Bari&fontSize=54&fontColor=ffffff&fontAlignY=35&desc=AI%20Engineer%20%E2%80%A2%20Full%20Stack%20Developer%20%E2%80%A2%20Computer%20Vision&descSize=18&descAlignY=56&animation=fadeIn" width="100%" alt="Md Rofiqul Bari" />
 
 <a href="https://github.com/Md-Bari">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=667EEA&center=true&vCenter=true&width=700&lines=AI+Engineer+%40+Betopia+Limited;Building+RAG+pipelines+and+LLM+agents;Computer+Vision+%26+Medical+Imaging+Researcher;FastAPI+%7C+Django+%7C+Next.js+%7C+PyTorch" alt="Typing headline" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=667EEA&center=true&vCenter=true&width=700&lines=AI+Engineer+%40+Ha-Meem+Group;Building+RAG+pipelines+and+LLM+agents;Computer+Vision+%26+Medical+Imaging+Researcher;FastAPI+%7C+Django+%7C+Next.js+%7C+PyTorch" alt="Typing headline" />
 </a>
 
 <p>
