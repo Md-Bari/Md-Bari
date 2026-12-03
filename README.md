@@ -107,7 +107,7 @@ class RofiqulBari:
 
 ## 💼 Experience
 
-**AI Engineer** · *Betopia Limited, Dhaka* · Feb 2026 – Present
+**AI Engineer** · *Ha-Meem Group, Dhaka* · Feb 2026 – Present
 
 - Designed AI-powered business applications with Python, Next.js, FastAPI, Django, and PostgreSQL
 - Built and deployed LLM-powered chatbots and agents using LangChain, LangGraph, and custom RAG pipelines
