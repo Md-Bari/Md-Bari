@@ -27,7 +27,7 @@
 class RofiqulBari:
     name      = "Md Rofiqul Bari"
     location  = "Dhaka, Bangladesh 🇧🇩"
-    role      = "AI Engineer @ Betopia Limited"
+    role      = "AI Engineer @ Ha-Meem Group"
     education = "BSc in CSE, DIU (CGPA 3.87/4.00)"
     focus = [
         "LLM chatbots & agents (LangChain, LangGraph)",
